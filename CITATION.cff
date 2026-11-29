@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Resilient Würzburg: Web-based decision-support tool for urban heat, vulnerability and unsealing"
+authors:
+  - family-names: Keller
+    given-names: Marvin
+    orcid: "https://orcid.org/0009-0003-5334-1351"
+    affiliation: "Technical University of Applied Sciences Würzburg-Schweinfurt (THWS)"
+version: 1.0.0
+date-released: 2026-11-29
+repository-code: "https://github.com/therealtaco-hub/resilientes_wuerzburg"
+url: "https://resilientes-wuerzburg.vercel.app/"
+license: MIT
+abstract: >-
+  Interactive web application analysing urban heat islands (Landsat LST),
+  social heat vulnerability (Zensus 2022) and unsealing potential (ATKIS/OSM)
+  in Würzburg, with what-if simulations for tree planting and surface unsealing.
+keywords:
+  - urban heat island
+  - heat vulnerability index
+  - surface unsealing
+  - decision support
+  - Würzburg
+preferred-citation:
+  type: conference-paper
+  title: "Simulating Urban Climate Resilience: A Web-Based Decision-Support Tool for Tree Planting and Surface Unsealing in Würzburg"
+  authors:
+    - family-names: Keller
+      given-names: Marvin
+      orcid: "https://orcid.org/0009-0003-5334-1351"
+    - family-names: Urban
+      given-names: Maximilian
+      orcid: "https://orcid.org/0009-0003-7096-8551"
+    - family-names: Weber
+      given-names: Kristin
+      orcid: "https://orcid.org/0000-0002-8259-0424"
+    - family-names: Schillinger
+      given-names: Rolf
+  conference:
+    name: "MDIS 2026"
+    city: Sibiu
+    country: RO
+  publisher:
+    name: Springer
+  series: "Communications in Computer and Information Science"
+  # Nach Erscheinen ergänzen: collection-title, volume, start, end, year, doi
